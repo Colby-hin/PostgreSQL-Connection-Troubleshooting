@@ -1,7 +1,5 @@
 # Troubleshooting a PostgreSQL Connection
 
-![SadServers scenario 7, Bucharest, Connecting to Postgres](screenshots/01_scenario.png) ![The time limit for the lab was 15 minutes.](screenshots/02_time_limit.png)
-
 In the Bucharest lab on SadServers, a web application lost access to PostgreSQL after an authentication change. I traced the problem to the order of two rules in `pg_hba.conf`.
 
 ## Reproducing the error
@@ -51,7 +49,3 @@ I ran `pg_reload_conf()` to apply the change without restarting PostgreSQL. I re
 I ran the SadServers check and passed the lab in **9 minutes and 13 seconds**.
 
 ![SadServers confirmed the solution was correct in 9 minutes and 13 seconds.](screenshots/09_lab_result.png)
-
-*Colby Hinchy*
-
-[Word version](docs/PostgreSQL_Troubleshooting.docx)
